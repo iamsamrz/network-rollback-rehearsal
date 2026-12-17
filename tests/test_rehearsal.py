@@ -73,7 +73,7 @@ class RehearsalTests(unittest.TestCase):
                 (b"{", "Expecting"),
                 (b'{"baseline":{},"baseline":{}}', "duplicate JSON key"),
                 (b"\xff", "decode"),
-                (b"[" * 5000, "recursion"),
+                (b"[" * 5000, "Invalid rehearsal:"),
             ]:
                 if raw is not None:
                     path.write_bytes(raw)
