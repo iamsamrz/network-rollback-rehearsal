@@ -1,0 +1,40 @@
+{
+  "baseline": {
+    "switch-demo/port-1/admin-up": true,
+    "switch-demo/port-2/admin-up": false
+  },
+  "change": [
+    {
+      "key": "switch-demo/vlan-299/enabled",
+      "before": null,
+      "after": true
+    },
+    {
+      "key": "switch-demo/port-2/admin-up",
+      "before": false,
+      "after": true
+    },
+    {
+      "key": "switch-demo/port-1/admin-up",
+      "before": true,
+      "after": false
+    }
+  ],
+  "rollback": [
+    {
+      "key": "switch-demo/port-1/admin-up",
+      "before": false,
+      "after": true
+    },
+    {
+      "key": "switch-demo/port-2/admin-up",
+      "before": true,
+      "after": false
+    },
+    {
+      "key": "switch-demo/vlan-299/enabled",
+      "before": true,
+      "after": null
+    }
+  ]
+}
